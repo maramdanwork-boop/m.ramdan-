@@ -1,0 +1,28 @@
+{
+  "name": "m-ramdan-hse",
+  "version": "0.1.0",
+  "private": true,
+  "description": "M.Ramdan HSE bilingual application prototype",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "build:android": "npx cap sync android",
+    "build:windows": "electron-builder --win nsis portable"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3",
+    "electron": "^37.2.6",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.mramdan.hse",
+    "productName": "M.Ramdan HSE",
+    "directories": { "output": "dist" },
+    "files": ["www/**/*", "electron/**/*", "package.json"],
+    "win": { "target": ["nsis", "portable"], "artifactName": "MRamdan-HSE-${version}-Windows.${ext}" },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true }
+  }
+}
