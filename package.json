@@ -6,7 +6,7 @@
   "main": "electron/main.cjs",
   "scripts": {
     "build:android": "npx cap sync android",
-    "build:windows": "electron-builder --win nsis portable --publish never"
+    "build:windows": "electron-builder --win nsis --publish never"
   },
   "dependencies": {
     "@capacitor/android": "^7.4.3",
@@ -30,10 +30,9 @@
     ],
     "win": {
       "target": [
-        "nsis",
-        "portable"
+        "nsis"
       ],
-      "artifactName": "MRamdan-HSE-${version}-Windows.${ext}"
+      "artifactName": "MRamdan-HSE-${version}-Setup.${ext}"
     },
     "nsis": {
       "oneClick": false,
