@@ -1,0 +1,6 @@
+{
+  "appId": "com.mramdan.hse",
+  "appName": "M.Ramdan HSE",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
